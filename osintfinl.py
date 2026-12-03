@@ -563,7 +563,7 @@ DAILY_CREDITS = 1
 REFERRAL_CREDITS = 1
 
 # Bot Credit Line (using special bold)
-BOT_CREDIT = "⚡ ʙᴏᴛ ᴍᴀᴅᴇ ʙʏ : @Raizz_Baby28"
+BOT_CREDIT = "⚡ ʙᴏᴛ ᴍᴀᴅᴇ ʙʏ : @CODLAME01"
 
 # ── Feature Credit Costs (Admin can change at runtime) ──
 # Feature costs loaded from DB, fallback to defaults
@@ -9534,7 +9534,7 @@ def premium_btn(m):
         "✨ <b>ɴᴏ ᴄʀᴇᴅɪᴛ ᴄᴏꜱᴛ</b>\n"
         "✨ <b>ᴀʟʟ ꜰᴇᴀᴛᴜʀᴇꜱ ᴜɴʟᴏᴄᴋᴇᴅ</b>\n\n"
         "💳 ᴜꜱᴇ <b>Purchase Premium</b> button to buy with ₹ Money!\n"
-        "📲 ᴄᴏɴᴛᴀᴄᴛ: @ImmortalDady"
+        "📲 ᴄᴏɴᴛᴀᴄᴛ: @CODLAME01"
     )
     bot.reply_to(m, format_message(text), parse_mode='HTML')
 
